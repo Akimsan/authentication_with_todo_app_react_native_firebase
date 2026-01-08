@@ -1,0 +1,17 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "paths": {
+      "@/*": [
+        "./*"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx",
+    ".expo/types/**/*.ts",
+    "expo-env.d.ts"
+, "app/signup.js", "app/login.js", "app/(tabs)/index.js", "app/modal.js", "app/index.js", "app/_layout.js", "constants/firebase.js", "app/(tabs)/_layout.js", "app/(tabs)/explore.js"  ]
+}
